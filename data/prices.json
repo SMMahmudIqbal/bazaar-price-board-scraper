@@ -1,22 +1,22 @@
 {
   "live": true,
-  "scannedAt": "2026-12-07T01:22:54.676Z",
+  "scannedAt": "2026-12-07T10:11:58.703Z",
   "shops": {
     "shwapno": {
       "ok": false,
-      "checkedAt": "2026-12-07T01:22:54.876Z",
+      "checkedAt": "2026-12-07T10:11:58.988Z",
       "items": [],
       "reason": "no structured price data found on the page"
     },
     "chaldal": {
       "ok": false,
-      "checkedAt": "2026-12-07T01:22:58.916Z",
+      "checkedAt": "2026-12-07T10:12:03.817Z",
       "items": [],
       "reason": "no structured price data found on the page"
     },
     "agora": {
       "ok": true,
-      "checkedAt": "2026-12-07T01:23:27.141Z",
+      "checkedAt": "2026-12-07T10:12:28.364Z",
       "items": [
         {
           "shop": "Agora",
@@ -135,7 +135,7 @@
           "pack": "2 L",
           "packQty": 2,
           "unit": "L",
-          "price": 408,
+          "price": 414,
           "was": null
         },
         {
@@ -175,7 +175,7 @@
           "pack": "1 L",
           "packQty": 1,
           "unit": "L",
-          "price": 204,
+          "price": 207,
           "was": null
         },
         {
@@ -185,7 +185,7 @@
           "pack": "5 L",
           "packQty": 5,
           "unit": "L",
-          "price": 1000,
+          "price": 1015,
           "was": null
         },
         {
@@ -355,7 +355,7 @@
           "pack": "5 L",
           "packQty": 5,
           "unit": "L",
-          "price": 1000,
+          "price": 1015,
           "was": null
         },
         {
@@ -365,7 +365,7 @@
           "pack": "5 L",
           "packQty": 5,
           "unit": "L",
-          "price": 1000,
+          "price": 1015,
           "was": null
         },
         {
@@ -375,7 +375,7 @@
           "pack": "2 L",
           "packQty": 2,
           "unit": "L",
-          "price": 408,
+          "price": 414,
           "was": null
         },
         {
@@ -385,7 +385,7 @@
           "pack": "1 L",
           "packQty": 1,
           "unit": "L",
-          "price": 204,
+          "price": 207,
           "was": null
         },
         {
@@ -423,13 +423,13 @@
     },
     "meena": {
       "ok": false,
-      "checkedAt": "2026-12-07T01:23:44.172Z",
+      "checkedAt": "2026-12-07T10:12:42.973Z",
       "items": [],
       "reason": "no structured price data found on the page"
     },
     "unimart": {
       "ok": false,
-      "checkedAt": "2026-12-07T01:23:51.014Z",
+      "checkedAt": "2026-12-07T10:12:49.376Z",
       "items": [],
       "reason": "no structured price data found on the page"
     }
