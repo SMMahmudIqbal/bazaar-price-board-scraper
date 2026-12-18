@@ -1,22 +1,22 @@
 {
   "live": true,
-  "scannedAt": "2026-12-17T23:00:03.019Z",
+  "scannedAt": "2026-12-18T02:02:34.377Z",
   "shops": {
     "shwapno": {
       "ok": false,
-      "checkedAt": "2026-12-17T23:00:03.067Z",
+      "checkedAt": "2026-12-18T02:02:34.593Z",
       "items": [],
       "reason": "no structured price data found on the page"
     },
     "chaldal": {
       "ok": false,
-      "checkedAt": "2026-12-17T23:00:08.334Z",
+      "checkedAt": "2026-12-18T02:02:38.657Z",
       "items": [],
       "reason": "no structured price data found on the page"
     },
     "agora": {
       "ok": true,
-      "checkedAt": "2026-12-17T23:00:34.146Z",
+      "checkedAt": "2026-12-18T02:03:04.215Z",
       "items": [
         {
           "shop": "Agora",
@@ -423,13 +423,13 @@
     },
     "meena": {
       "ok": false,
-      "checkedAt": "2026-12-17T23:00:49.525Z",
+      "checkedAt": "2026-12-18T02:03:19.522Z",
       "items": [],
       "reason": "no structured price data found on the page"
     },
     "unimart": {
       "ok": false,
-      "checkedAt": "2026-12-17T23:00:55.993Z",
+      "checkedAt": "2026-12-18T02:03:26.204Z",
       "items": [],
       "reason": "no structured price data found on the page"
     }
