@@ -1,22 +1,22 @@
 {
   "live": true,
-  "scannedAt": "2026-12-24T16:59:09.743Z",
+  "scannedAt": "2026-12-24T21:53:53.922Z",
   "shops": {
     "shwapno": {
       "ok": false,
-      "checkedAt": "2026-12-24T16:59:09.814Z",
+      "checkedAt": "2026-12-24T21:53:54.005Z",
       "items": [],
       "reason": "no structured price data found on the page"
     },
     "chaldal": {
       "ok": false,
-      "checkedAt": "2026-12-24T16:59:15.236Z",
+      "checkedAt": "2026-12-24T21:53:59.402Z",
       "items": [],
       "reason": "no structured price data found on the page"
     },
     "agora": {
       "ok": true,
-      "checkedAt": "2026-12-24T16:59:57.620Z",
+      "checkedAt": "2026-12-24T21:54:41.655Z",
       "items": [
         {
           "shop": "Agora",
@@ -315,7 +315,7 @@
           "pack": "5 kg",
           "packQty": 5,
           "unit": "kg",
-          "price": 480,
+          "price": 460,
           "was": null
         },
         {
@@ -423,13 +423,13 @@
     },
     "meena": {
       "ok": false,
-      "checkedAt": "2026-12-24T17:00:12.542Z",
+      "checkedAt": "2026-12-24T21:54:57.106Z",
       "items": [],
       "reason": "no structured price data found on the page"
     },
     "unimart": {
       "ok": false,
-      "checkedAt": "2026-12-24T17:00:18.989Z",
+      "checkedAt": "2026-12-24T21:55:03.834Z",
       "items": [],
       "reason": "no structured price data found on the page"
     }
